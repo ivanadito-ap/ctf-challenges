@@ -9,6 +9,6 @@ TBA
 `nc <ip_address> 9082`
 
 ## Info
-Competition: GEMASTIK 2025
-Original Author: daffainfo
+Competition: GEMASTIK 2025  
+Original Author: daffainfo  
 Original Flag: `GEMASTIK18{5230e7b97ebd5d1a23d956aae28fbb9d}`
